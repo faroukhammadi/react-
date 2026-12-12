@@ -1,11 +1,17 @@
 import React from 'react'
+import Hero from '../components/Hero'
+import LatestCollection from '../components/LatestCollection'
 
-function about() {
-  return (
-    <div>
-      
-    </div>
-  )
+
+function Home() {
+    return (
+        <div>
+            <Hero />
+            <LatestCollection />
+        </div>
+    )
 }
 
-export default about
+export default Home
+
+
